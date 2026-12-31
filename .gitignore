@@ -1,0 +1,11 @@
+members*.txt
+spaces*.txt
+.env*
+*.o
+/client
+/serverA
+/serverP
+/serverM
+/serverR
+*.tar.gz
+*.pcap*
